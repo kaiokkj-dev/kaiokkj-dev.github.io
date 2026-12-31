@@ -1,6 +1,6 @@
 # Kaio Henrique - Portfólio
 
-Portfólio desenvolvido para apresentar projetos autorais criados durante meu processo de aprendizado em desenvolvimento front-end.
+Portfólio desenvolvido para apresentar minha experiência e meus projetos autorais em desenvolvimento full-stack.
 
 Os projetos demonstram:
 - Lógica de programação
@@ -8,4 +8,4 @@ Os projetos demonstram:
 - Estruturação de layout
 - Responsividade
 
-Estou em busca de uma oportunidade de estágio para aplicar e expandir meus conhecimentos.
+Atualmente sou desenvolvedor full-stack na Huze Pet, com foco em front-end e UI.
