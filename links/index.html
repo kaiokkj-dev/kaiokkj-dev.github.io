@@ -242,7 +242,7 @@ li:nth-child(n+5), footer { animation-delay: .74s; }
   <footer>
     <a class="email" href="mailto:kaiohenriquemalaquias@gmail.com">kaiohenriquemalaquias@gmail.com</a>
     <p class="assinatura">Desenvolvido por <span>Kaio</span></p>
-    <p class="copy">© 2026</p>
+    <p class="copy">© <span id="ano">2027</span></p>
   </footer>
 </main>
 
@@ -253,6 +253,7 @@ document.getElementById("tema").addEventListener("click", () => {
   try { localStorage.setItem("tema", raiz.dataset.theme); } catch {}
 });
 
+document.getElementById("ano").textContent = new Date().getFullYear(); // ano atual, automático
 const semAnimacao = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const temMouse = matchMedia("(hover: hover) and (pointer: fine)").matches;
 
